@@ -28719,5 +28719,10 @@
     "author": "Kiang",
     "description": "This plugin has not been manually reviewed by Obsidian staff. Upload images to cloud storage (R2/S3) with automatic compression. Paste or drag images to get a Markdown link instantly.",
     "repo": "keepwonder/ezimage-obsidian"
+  },
+  {
+    "id": "graph-source-color",
+    "repo": "Karl-CN/graph-source-color",
+    "branch": "main"
   }
 ]
